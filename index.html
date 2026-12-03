@@ -433,6 +433,12 @@
   }
 
   .project-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+  .project-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .project-links a {
+    color: var(--sky); font-size: 0.8rem; font-weight: 600; text-decoration: none;
+    border: 1px solid rgba(111, 194, 247, 0.35); border-radius: 6px; padding: 4px 10px;
+  }
+  .project-links a:hover { background: rgba(111, 194, 247, 0.12); }
 
   .project-tag {
     background: rgba(26, 108, 168, 0.14);
@@ -541,15 +547,15 @@
       <div class="hero-eyebrow">AI Engineering Student - ENSIA Algeria</div>
       <h1 class="hero-name">Lina Wafaa<br><span>Bentiba</span></h1>
       <p class="hero-tagline">
-        Building intelligent systems at the intersection of <strong style="color:#a8cce0">reinforcement learning</strong>, <strong style="color:#a8cce0">deep learning</strong>, and <strong style="color:#a8cce0">remote sensing</strong>. From training RL agents and CNN/GAN satellite models to deploying NLP-powered dashboards, I turn research into working solutions.
+        Building intelligent systems across <strong style="color:#a8cce0">reinforcement learning</strong>, <strong style="color:#a8cce0">interpretability</strong> and <strong style="color:#a8cce0">large language models</strong>. From fine-tuning translation models and designing agentic pipelines to deploying microservices on Kubernetes, I turn research into working solutions.
       </p>
       <div class="hero-chips">
         <span class="chip">Reinforcement Learning</span>
-        <span class="chip">CNN / GAN</span>
-        <span class="chip">Remote Sensing</span>
+        <span class="chip">Interpretability</span>
+        <span class="chip">LLM Fine-Tuning</span>
+        <span class="chip">AI Agents</span>
         <span class="chip">Python · PyTorch</span>
-        <span class="chip">NLP</span>
-        <span class="chip">Full-Stack</span>
+        <span class="chip">Kubernetes</span>
       </div>
       <div class="hero-cta">
         <a href="#projects" class="btn-primary">View Projects</a>
@@ -566,22 +572,23 @@
     <h2 class="section-title">About Me</h2>
     <div class="about-grid fade-up">
       <div class="about-text">
-        <p>I'm a final-year AI Engineering student at <span class="about-highlight">ENSIA (Ecole Nationale Superieure d'Intelligence Artificielle)</span>, Algeria's premier AI-focused engineering school. My work sits at the crossroads of reinforcement learning, computer vision, and applied machine learning.</p>
-        <p>I've built real systems for real institutions, an <span class="about-highlight">intelligent analytics dashboard</span> for Algerie Poste, <span class="about-highlight">CNN/GAN pan-sharpening pipelines</span> for CNTS, and a <span class="about-highlight">human-in-the-loop Arabic translation system</span> fine-tuned with QLoRA.</p>
-        <p>I'm currently seeking a <span class="about-highlight">Final Year Project supervisor</span> to conduct applied AI research in <span class="about-highlight">Reinforcement Learning</span>, from RL theory and algorithm design to real-world applications in control, robotics, or decision-making systems.</p>
+        <p>I'm a final-year AI Engineering student at <span class="about-highlight">ENSIA (École Nationale Supérieure d'Intelligence Artificielle)</span>, Algeria's AI-focused engineering school. My work sits at the crossroads of reinforcement learning, interpretability, NLP and applied machine learning.</p>
+        <p>My final-year research project studies <span class="about-highlight">intrinsic interpretability in RL-based autonomous driving</span>, using sparse autoencoders and concept bottleneck policies, co-supervised remotely by a university professor in France.</p>
+        <p>I've built systems for real institutions and open-source projects: an <span class="about-highlight">intelligent analytics dashboard</span> for Algérie Poste, <span class="about-highlight">CNN/GAN pan-sharpening models</span> at CNTS, a <span class="about-highlight">human-in-the-loop Arabic translation system</span> whose QLoRA-fine-tuned model more than doubled BLEU, and a <span class="about-highlight">microservices platform on Kubernetes</span>.</p>
+        <p>I'm looking for <span class="about-highlight">AI/ML internships and junior roles</span>, and I plan to pursue a <span class="about-highlight">PhD</span> in reinforcement learning and interpretability.</p>
       </div>
       <div class="stats-grid">
         <div class="stat-card">
-          <span class="stat-number">4+</span>
+          <span class="stat-number">4</span>
           <span class="stat-label">Research & Industry Internships</span>
         </div>
         <div class="stat-card">
-          <span class="stat-number">8</span>
-          <span class="stat-label">Key Projects Shipped</span>
+          <span class="stat-number">21→49</span>
+          <span class="stat-label">BLEU after QLoRA Fine-Tuning (Tarjama)</span>
         </div>
         <div class="stat-card">
-          <span class="stat-number">RL</span>
-          <span class="stat-label">Q-Learning, SARSA & HER Implemented</span>
+          <span class="stat-number">3×</span>
+          <span class="stat-label">Throughput Gain Measured, Cassandra vs PostgreSQL</span>
         </div>
         <div class="stat-card">
           <span class="stat-number">2027</span>
@@ -600,33 +607,67 @@
     <div class="skills-grid">
       <div class="skill-card fade-up">
         <span class="skill-icon">🎮</span>
-        <div class="skill-cat">Reinforcement Learning</div>
+        <div class="skill-cat">Reinforcement Learning & Interpretability</div>
         <div class="skill-tags">
           <span class="skill-tag">Q-Learning</span>
-          <span class="skill-tag">Deep Q-Networks (DQN)</span>
+          <span class="skill-tag">DQN</span>
           <span class="skill-tag">Policy Gradient</span>
           <span class="skill-tag">Actor-Critic (A2C/A3C)</span>
           <span class="skill-tag">PPO</span>
-          <span class="skill-tag">Hindsight Experience Replay (HER)</span>
-          <span class="skill-tag">OpenAI Gym</span>
-          <span class="skill-tag">MDP Formulation</span>
+          <span class="skill-tag">HER</span>
+          <span class="skill-tag">Gymnasium</span>
+          <span class="skill-tag">Stable-Baselines3</span>
+          <span class="skill-tag">Sparse Autoencoders</span>
+          <span class="skill-tag">Concept Bottleneck Policies</span>
         </div>
       </div>
       <div class="skill-card fade-up" style="transition-delay:0.06s">
         <span class="skill-icon">🧠</span>
         <div class="skill-cat">Machine Learning & Deep Learning</div>
         <div class="skill-tags">
+          <span class="skill-tag">PyTorch</span>
+          <span class="skill-tag">TensorFlow</span>
+          <span class="skill-tag">Scikit-learn</span>
           <span class="skill-tag">CNN</span>
           <span class="skill-tag">GAN</span>
-          <span class="skill-tag">SVM</span>
           <span class="skill-tag">Transformers</span>
-          <span class="skill-tag">NLP</span>
           <span class="skill-tag">Time-Series</span>
-          <span class="skill-tag">Scikit-learn</span>
-          <span class="skill-tag">PyTorch / TensorFlow</span>
+          <span class="skill-tag">NumPy / Pandas</span>
         </div>
       </div>
       <div class="skill-card fade-up" style="transition-delay:0.12s">
+        <span class="skill-icon">💬</span>
+        <div class="skill-cat">LLMs & NLP</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Hugging Face Transformers</span>
+          <span class="skill-tag">PEFT (LoRA / QLoRA)</span>
+          <span class="skill-tag">NLLB</span>
+          <span class="skill-tag">Sentence Embeddings</span>
+          <span class="skill-tag">FAISS</span>
+          <span class="skill-tag">LLM-as-Judge</span>
+          <span class="skill-tag">Multi-Agent Pipelines</span>
+          <span class="skill-tag">BLEU / chrF / COMET</span>
+        </div>
+      </div>
+      <div class="skill-card fade-up" style="transition-delay:0.18s">
+        <span class="skill-icon">⚙️</span>
+        <div class="skill-cat">Systems & MLOps</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">Kubernetes</span>
+          <span class="skill-tag">Kafka</span>
+          <span class="skill-tag">Spring Boot</span>
+          <span class="skill-tag">Flask</span>
+          <span class="skill-tag">PostgreSQL</span>
+          <span class="skill-tag">Cassandra</span>
+          <span class="skill-tag">Redis</span>
+          <span class="skill-tag">MinIO / S3</span>
+          <span class="skill-tag">Prometheus / Grafana</span>
+          <span class="skill-tag">GitHub Actions</span>
+          <span class="skill-tag">Linux (Fedora)</span>
+        </div>
+      </div>
+      <div class="skill-card fade-up" style="transition-delay:0.24s">
         <span class="skill-icon">🛰️</span>
         <div class="skill-cat">Remote Sensing & Geospatial</div>
         <div class="skill-tags">
@@ -637,46 +678,20 @@
           <span class="skill-tag">Satellite Pipelines</span>
         </div>
       </div>
-      <div class="skill-card fade-up" style="transition-delay:0.18s">
+      <div class="skill-card fade-up" style="transition-delay:0.3s">
         <span class="skill-icon">💻</span>
-        <div class="skill-cat">Programming Languages</div>
+        <div class="skill-cat">Programming & Web</div>
         <div class="skill-tags">
           <span class="skill-tag">Python</span>
-          <span class="skill-tag">C++</span>
           <span class="skill-tag">Java</span>
-          <span class="skill-tag">Kotlin</span>
-          <span class="skill-tag">Dart</span>
+          <span class="skill-tag">C++</span>
+          <span class="skill-tag">JavaScript / TypeScript</span>
           <span class="skill-tag">SQL</span>
           <span class="skill-tag">R</span>
           <span class="skill-tag">Bash</span>
-        </div>
-      </div>
-      <div class="skill-card fade-up" style="transition-delay:0.24s">
-        <span class="skill-icon">🌐</span>
-        <div class="skill-cat">Web & Mobile Development</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Flask</span>
-          <span class="skill-tag">React</span>
-          <span class="skill-tag">Next.js</span>
+          <span class="skill-tag">Kotlin / Dart</span>
+          <span class="skill-tag">React / Next.js</span>
           <span class="skill-tag">Flutter</span>
-          <span class="skill-tag">Android (Kotlin)</span>
-          <span class="skill-tag">React Native</span>
-          <span class="skill-tag">REST APIs</span>
-          <span class="skill-tag">Vercel</span>
-        </div>
-      </div>
-      <div class="skill-card fade-up" style="transition-delay:0.30s">
-        <span class="skill-icon">⚙️</span>
-        <div class="skill-cat">DevOps, DBs & Security</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Git</span>
-          <span class="skill-tag">Docker</span>
-          <span class="skill-tag">Podman</span>
-          <span class="skill-tag">Oracle SQL</span>
-          <span class="skill-tag">SQLite</span>
-          <span class="skill-tag">Linux (Fedora)</span>
-          <span class="skill-tag">Nmap</span>
-          <span class="skill-tag">Nikto</span>
         </div>
       </div>
     </div>
@@ -689,20 +704,6 @@
     <div class="section-label">Work History</div>
     <h2 class="section-title">Professional Experience</h2>
     <div class="timeline fade-up">
-
-      <div class="timeline-item">
-        <div class="exp-header">
-          <div class="exp-title">AI Engineer & Data Visualization Intern</div>
-          <div class="exp-org">Algerie Poste</div>
-          <div class="exp-meta">Jan 2025 - Mar 2025 - Oran, Algeria</div>
-        </div>
-        <ul class="exp-bullets">
-          <li>Co-designed <strong>NexaDash</strong>, an intelligent decision-support dashboard serving real operational teams, built collaboratively with Algerie Poste's institutional stakeholders.</li>
-          <li>Integrated predictive ML models with NLP-powered natural-language query interfaces for non-technical users.</li>
-          <li>Engineered front-end / back-end integration delivering real-time analytics and actionable KPIs.</li>
-        </ul>
-      </div>
-
       <div class="timeline-item">
         <div class="exp-header">
           <div class="exp-title">Remote Sensing & Deep Learning Intern</div>
@@ -714,6 +715,19 @@
           <li>Implemented and evaluated <strong>GAN architectures</strong> for high-fidelity multispectral reconstruction, surpassing classical methods on SSIM/PSNR metrics.</li>
           <li>Designed full evaluation pipelines using geospatial quality metrics and visual inspection protocols.</li>
           <li>Collaborated with CNTS researchers to optimize satellite image processing pipelines end-to-end.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="exp-header">
+          <div class="exp-title">AI Engineer & Data Visualization Intern</div>
+          <div class="exp-org">Algerie Poste</div>
+          <div class="exp-meta">Jan 2025 - Mar 2025 - Oran, Algeria</div>
+        </div>
+        <ul class="exp-bullets">
+          <li>Co-designed <strong>NexaDash</strong>, an intelligent decision-support dashboard serving real operational teams, built collaboratively with Algerie Poste's institutional stakeholders.</li>
+          <li>Integrated predictive ML models with NLP-powered natural-language query interfaces for non-technical users.</li>
+          <li>Engineered front-end / back-end integration delivering real-time analytics and actionable KPIs.</li>
         </ul>
       </div>
 
@@ -736,11 +750,9 @@
           <div class="exp-meta">Jun - Jul 2023 - Oran, Algeria</div>
         </div>
         <ul class="exp-bullets">
-          <li>Maintained and optimized enterprise-critical databases; configured servers, storage, and network hardware.</li>
-          <li>Supported IT teams in guaranteeing infrastructure stability and performance.</li>
+          <li>Gained practical exposure to enterprise databases, network administration, directory services and datacentre operations.</li>
         </ul>
       </div>
-
     </div>
   </div>
 </section>
@@ -751,8 +763,70 @@
     <div class="section-label">What I've Built</div>
     <h2 class="section-title">Key Projects</h2>
     <div class="projects-grid">
-
       <div class="project-card fade-up">
+        <span class="project-emoji">🔍</span>
+        <div class="project-meta">Open-Source Research Tool</div>
+        <div class="project-title">PolicyLens: Interpretability for RL Policies</div>
+        <p class="project-desc">Python toolkit that opens up a trained reinforcement-learning policy: it finds the concepts the policy has learned and explains each of its decisions in human terms.</p>
+        <ul class="project-highlights">
+          <li>Records activations of PyTorch and Stable-Baselines3 policies</li>
+          <li>Sparse autoencoder explains 98.9% of activation variance on the demo policy</li>
+          <li>Interactive dashboard with episode replay, plus an audit report</li>
+        </ul>
+        <div class="project-tags">
+          <span class="project-tag">PyTorch</span>
+          <span class="project-tag">Sparse Autoencoders</span>
+          <span class="project-tag">Gymnasium</span>
+          <span class="project-tag">Interpretability</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/an162/policylens" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="project-card fade-up" style="transition-delay:0.07s">
+        <span class="project-emoji">🌐</span>
+        <div class="project-meta">NLP Team Project</div>
+        <div class="project-title">Tarjama: Human-in-the-Loop Arabic Machine Translation</div>
+        <p class="project-desc">Translation environment for English→Arabic and French→Arabic that keeps improving from translator corrections, through an agentic pipeline and QLoRA fine-tuning.</p>
+        <ul class="project-highlights">
+          <li>10 multilingual models benchmarked on 7,000 held-out pairs</li>
+          <li>NLLB-3.3B fine-tuned with QLoRA: BLEU 21.2 → 48.8, chrF++ 48.6 → 76.6</li>
+          <li>6-agent pipeline: chrF + LLM-judge validation, FAISS deduplication, automatic fine-tuning triggers</li>
+        </ul>
+        <div class="project-tags">
+          <span class="project-tag">NLP</span>
+          <span class="project-tag">QLoRA</span>
+          <span class="project-tag">NLLB-3.3B</span>
+          <span class="project-tag">FAISS</span>
+          <span class="project-tag">Multi-agent</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/an162/Tarjama-" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://huggingface.co/lia39nf/tarjama-nllb-3.3b-lora" target="_blank" rel="noopener">🤗 Model</a>
+        </div>
+      </div>
+      <div class="project-card fade-up" style="transition-delay:0.14s">
+        <span class="project-emoji">☸️</span>
+        <div class="project-meta">Systems Project</div>
+        <div class="project-title">Enterprise DMS: Event-Driven Microservices on Kubernetes</div>
+        <p class="project-desc">Document-management platform built as Spring Boot microservices behind a JWT-secured gateway, with S3 storage, comments, and a Kafka pipeline that translates documents with an LLM.</p>
+        <ul class="project-highlights">
+          <li>Deployed on Kubernetes with autoscaling and Prometheus/Grafana monitoring</li>
+          <li>PostgreSQL, Cassandra, MinIO and Redis, each used where it fits</li>
+          <li>k6 load test at 100 users: Cassandra reached 3× PostgreSQL's throughput with ~90× lower p95 latency</li>
+        </ul>
+        <div class="project-tags">
+          <span class="project-tag">Java</span>
+          <span class="project-tag">Spring Boot</span>
+          <span class="project-tag">Kafka</span>
+          <span class="project-tag">Kubernetes</span>
+          <span class="project-tag">React</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/an162/enterprise-dms" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="project-card fade-up" style="transition-delay:0.21s">
         <span class="project-emoji">🎮</span>
         <div class="project-meta">Academic Project</div>
         <div class="project-title">RL Maze & Path-Finding Visual Simulator</div>
@@ -770,8 +844,7 @@
           <span class="project-tag">Pygame</span>
         </div>
       </div>
-
-      <div class="project-card fade-up" style="transition-delay:0.07s">
+      <div class="project-card fade-up" style="transition-delay:0.28s">
         <span class="project-emoji">🏥</span>
         <div class="project-meta">AI Project</div>
         <div class="project-title">Hospital Route Optimization AI</div>
@@ -787,69 +860,7 @@
           <span class="project-tag">Health Tech</span>
         </div>
       </div>
-
-      <div class="project-card fade-up" style="transition-delay:0.14s">
-        <span class="project-emoji">🌐</span>
-        <div class="project-meta">NLP Team Project</div>
-        <div class="project-title">Tarjama - Human-in-the-Loop Arabic Machine Translation</div>
-        <p class="project-desc">Built a HITL translation environment for English-Arabic and French-Arabic. Curated a large-scale multi-domain parallel corpus and designed an agentic pipeline for continuous learning from human feedback.</p>
-        <ul class="project-highlights">
-          <li>NLLB-3.3B fine-tuned with QLoRA: BLEU 48.81, METEOR 73.24, TER 30.52</li>
-          <li>6-agent orchestration: Preprocessor, Validator, Deduplicator, Executor, Monitor, Orchestrator</li>
-          <li>FAISS-based deduplication & automatic fine-tuning triggers</li>
-        </ul>
-        <div class="project-tags">
-          <span class="project-tag">NLP</span>
-          <span class="project-tag">QLoRA</span>
-          <span class="project-tag">NLLB-3.3B</span>
-          <span class="project-tag">Multi-agent</span>
-        </div>
-      </div>
-
-      <div class="project-card fade-up" style="transition-delay:0.21s">
-        <span class="project-emoji">📊</span>
-        <div class="project-meta">Industry Project</div>
-        <div class="project-title">NexaDash - Customizable AI Dashboard</div>
-        <p class="project-desc">Customizable prompt-based intelligent dashboard developed for Algerie Poste. Integrates predictive analytics, NLP query interface, real-time KPI visualization, and AI-powered prompts for postal operations.</p>
-        <ul class="project-highlights">
-          <li>Custom AI prompts & real-time data visualization</li>
-          <li>NLP natural-language query interface for non-technical users</li>
-          <li>Built collaboratively with institutional stakeholders</li>
-        </ul>
-        <div class="project-tags">
-          <span class="project-tag">React</span>
-          <span class="project-tag">Next.js</span>
-          <span class="project-tag">Flask</span>
-          <span class="project-tag">NLP</span>
-        </div>
-      </div>
-
-      <div class="project-card fade-up" style="transition-delay:0.28s">
-        <span class="project-emoji">🛰️</span>
-        <div class="project-meta">Research Project</div>
-        <div class="project-title">CNN/GAN Pan-Sharpening for Satellite Imagery</div>
-        <p class="project-desc">Deep learning image fusion to produce high-resolution multispectral satellite images. Implemented and compared CNN vs. GAN approaches; evaluated using SSIM, PSNR, and spectral fidelity metrics.</p>
-        <div class="project-tags">
-          <span class="project-tag">PyTorch</span>
-          <span class="project-tag">CNN</span>
-          <span class="project-tag">GAN</span>
-          <span class="project-tag">Remote Sensing</span>
-        </div>
-      </div>
-
       <div class="project-card fade-up" style="transition-delay:0.35s">
-        <span class="project-emoji">🌍</span>
-        <div class="project-meta">Research Project</div>
-        <div class="project-title">GEE Remote Sensing Analysis Pipeline</div>
-        <p class="project-desc">Google Earth Engine-based ML pipeline for land cover classification, vegetation index extraction, and environmental change detection over Algeria.</p>
-        <div class="project-tags">
-          <span class="project-tag">Google Earth Engine</span>
-          <span class="project-tag">Python</span>
-          <span class="project-tag">NDVI</span>
-        </div>
-      </div>
-
-      <div class="project-card fade-up" style="transition-delay:0.42s">
         <span class="project-emoji">📱</span>
         <div class="project-meta">Mobile Application</div>
         <div class="project-title">Addiction Recovery Mobile App</div>
@@ -860,19 +871,6 @@
           <span class="project-tag">UI/UX</span>
         </div>
       </div>
-
-      <div class="project-card fade-up" style="transition-delay:0.49s">
-        <span class="project-emoji">🏭</span>
-        <div class="project-meta">Academic Project</div>
-        <div class="project-title">MRP System</div>
-        <p class="project-desc">Complete Material Requirements Planning system with full system architecture, database optimization, and user management module.</p>
-        <div class="project-tags">
-          <span class="project-tag">Java</span>
-          <span class="project-tag">Database</span>
-          <span class="project-tag">System Design</span>
-        </div>
-      </div>
-
     </div>
   </div>
 </section>
@@ -883,7 +881,7 @@
     <div class="section-label">Get In Touch</div>
     <h2 class="section-title">Let's Connect</h2>
     <p class="contact-subtitle">
-      I'm actively looking for a FYP supervisor for Reinforcement Learning research. I'm also open to collaborations, research discussions, and any opportunity to contribute to meaningful projects.
+      I'm open to AI/ML internships and junior roles, starting remotely now and full-time after June 2027, and to research collaborations in reinforcement learning and interpretability.
     </p>
     <div class="contact-links">
       <a href="mailto:lina.wafaa.bentiba@ensia.edu.dz" class="contact-link">
@@ -895,6 +893,9 @@
       <a href="https://github.com/an162" class="contact-link" target="_blank">
         <span>🐙</span> GitHub
       </a>
+      <a href="https://huggingface.co/lia39nf" class="contact-link" target="_blank">
+        <span>🤗</span> Hugging Face
+      </a>
       <a href="tel:+213772843673" class="contact-link">
         <span>📞</span> +213 7 72843673
       </a>
@@ -903,7 +904,7 @@
 </section>
 
 <footer>
-  &copy; 2025 Lina Wafaa Bentiba - AI Engineering Student - ENSIA Algeria
+  &copy; 2026 Lina Wafaa Bentiba - AI Engineering Student - ENSIA Algeria
 </footer>
 
 <script>
